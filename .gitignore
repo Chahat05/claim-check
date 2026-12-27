@@ -1,0 +1,4 @@
+testdata/sessions/*.lock
+/claim-check
+*.test
+bin/
